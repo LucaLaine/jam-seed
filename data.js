@@ -1461,16 +1461,12 @@ Platformer|Run, jump and land your way to the end.
 Precision Platformer|Tight controls, brutal jumps, instant respawns.
 Puzzle Platformer|Platforming where every room is a riddle.
 3D Platformer|Jump around a compact 3D playground.
-Collectathon|Explore a small world and grab everything in it.
-Metroidvania|A connected map that opens up as you gain new abilities.
-Knowledge-Gated Exploration|Progress by learning secrets, not by collecting upgrades.
 Roguelike|Permadeath runs through procedurally generated rooms.
 Roguelite|Die, keep a little progress, and try again stronger.
 Deckbuilder|Grow and refine a deck of cards over a run.
 Card Battler|Duel opponents with a hand of cards.
 Solitaire-like|A single-player card game with a twist.
 Dice Builder|Roll, upgrade and combo a pool of dice.
-Auto-Battler|Assemble a team, then watch it fight.
 Bullet Heaven|You are the bullet storm; mow down endless hordes.
 Bullet Hell|Weave through screens full of projectiles.
 Shoot 'em Up|Scrolling shooter with waves of enemies.
@@ -1481,17 +1477,10 @@ Retro FPS|Fast, sprite-based first-person shooting.
 Arena Shooter|Survive and score in a single enclosed arena.
 Beat 'em Up|Brawl through waves of enemies.
 Hack and Slash|Fast melee combat against crowds.
-Fighting Game|One-on-one local duels with a tiny roster.
 Boss Rush|Nothing but boss fights, back to back.
-Souls-lite|Punishing combat where you learn enemy patterns.
-Top-Down Action Adventure|Explore, fight and solve dungeons from above.
-Action RPG|Real-time combat with stats, loot and leveling.
-Turn-Based RPG|Plan each move in turn-based battles.
 Dungeon Crawler|Grid-based exploration of dark corridors.
 Turn-Based Tactics|Position units on a grid and outthink the enemy.
 Tower Defense|Place defenses to stop waves along a path.
-Micro Strategy|A tiny real-time strategy game with a handful of units.
-Survival|Gather, craft and stay alive.
 Survival Horror|Scarce resources, scary things and nowhere safe.
 Psychological Horror|Dread that comes from the mind, not just monsters.
 Stealth|Stay unseen and avoid a fight.
@@ -1512,21 +1501,11 @@ Logic Grid Puzzle|Deduce the solution from a set of clues on a grid.
 Falling Block Puzzle|Arrange falling pieces before they stack up.
 Match-3|Swap tiles to make matches and chain combos.
 Programming Puzzle|Solve problems by writing simple instructions.
-Automation|Build machines that do the work for you.
-Factory Builder|Design a small production line and keep it running.
 Idle / Incremental|Numbers go up; unlock systems over time.
 Clicker|Click to earn, spend to click better.
-City Builder|Grow a small town and keep its residents happy.
-Colony Sim|Keep a handful of colonists alive and productive.
-Management Sim|Juggle resources, staff and priorities.
-Tycoon|Build a business empire one upgrade at a time.
-Shopkeeper|Buy low, sell high and keep customers happy.
 Cooking Game|Prepare dishes fast and get the orders right.
-Farming Sim|Plant, tend and harvest through the seasons.
-Life Sim|Live a small everyday life with routines and relationships.
 Cozy Game|Low stakes and gentle goals in a warm atmosphere.
 Virtual Pet|Care for a creature that depends on you.
-Creature Collector|Find, befriend and train creatures.
 Fishing Game|Cast, wait, reel and discover what's down there.
 Job Simulator|Do a specific job, absurdly or faithfully.
 Delivery Game|Get the package from A to B, whatever it takes.
@@ -1554,4 +1533,9 @@ Stacking Game|Pile things up without toppling them.
 Digital Board Game|A tabletop-style game played on screen.
 Art Game|Experience comes first and mechanics second.
 Educational|Learn something real by playing.
+Score Attack Arcade|One screen, one mechanic, chase the high score.
+Puzzle Roguelike|Turn-based, puzzle-like fights in short runs.
+Small Survival|Get through a few nights with what you can scavenge.
+Single-Room Adventure|A whole adventure inside one detailed room.
+Snake-like|Grow longer, steer carefully, don't bite yourself.
 `;

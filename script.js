@@ -274,7 +274,7 @@
   // ---------- Init ----------
   $("#stats").textContent =
     `${words.length.toLocaleString()} words · ${phrases.length.toLocaleString()} hand-picked phrases · ` +
-    `${generatedCount.toLocaleString()}+ generated phrase combos · ${genres.length} indie-sized genres`;
+    `${generatedCount.toLocaleString()}+ generated phrase combos · ${genres.length} genres sized for a ~3-month build`;
 
   renderMode();
   renderLocks();
