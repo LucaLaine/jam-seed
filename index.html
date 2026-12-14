@@ -18,13 +18,22 @@
       <p class="tagline">A random theme and an indie-sized genre for your next game jam.</p>
     </header>
 
-    <div class="mode">
-      <span class="mode-label" id="wordsLabel">Words</span>
-      <label class="switch" title="Toggle between single words and short phrases (M)">
-        <input type="checkbox" id="phraseToggle" role="switch" aria-labelledby="wordsLabel phrasesLabel">
-        <span class="track"><span class="thumb"></span></span>
-      </label>
-      <span class="mode-label" id="phrasesLabel">Phrases</span>
+    <div class="controls">
+      <div class="mode">
+        <span class="mode-label" id="wordsLabel">Words</span>
+        <label class="switch" title="Toggle between single words and short phrases (M)">
+          <input type="checkbox" id="phraseToggle" role="switch" aria-labelledby="wordsLabel phrasesLabel">
+          <span class="track"><span class="thumb"></span></span>
+        </label>
+        <span class="mode-label" id="phrasesLabel">Phrases</span>
+      </div>
+      <div class="mode">
+        <label class="switch" title="Mix two genres from different families (F)">
+          <input type="checkbox" id="fusionToggle" role="switch" aria-labelledby="fusionLabel">
+          <span class="track"><span class="thumb"></span></span>
+        </label>
+        <span class="mode-label" id="fusionLabel">Genre fusion</span>
+      </div>
     </div>
 
     <section class="cards" aria-live="polite">
@@ -43,14 +52,21 @@
 
       <article class="card" id="genreCard">
         <div class="card-head">
-          <span class="label">Genre</span>
+          <span class="label" id="genreLabel">Genre</span>
           <button class="lock" data-slot="genre" aria-pressed="false" title="Lock genre (G)">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path class="shackle-open" d="M8 11V7a4 4 0 0 1 7.5-2"/><path class="shackle-closed" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
             <span class="lock-text">Lock</span>
           </button>
         </div>
-        <p class="value" id="genreValue">&nbsp;</p>
-        <p class="blurb" id="genreBlurb">&nbsp;</p>
+        <div class="genre-body">
+          <p class="value" id="genreValue">&nbsp;</p>
+          <p class="blurb" id="genreBlurb">&nbsp;</p>
+          <div class="fusion-part" id="fusionPart" hidden>
+            <p class="fuse-x"><span aria-hidden="true">×</span> mixed with</p>
+            <p class="value" id="genre2Value">&nbsp;</p>
+            <p class="blurb" id="genre2Blurb">&nbsp;</p>
+          </div>
+        </div>
       </article>
     </section>
 
@@ -59,7 +75,7 @@
       <button id="copyBtn" class="ghost">Copy</button>
       <button id="shareBtn" class="ghost">Share link</button>
     </div>
-    <p class="hint"><kbd>Space</kbd> randomize · <kbd>M</kbd> words/phrases · <kbd>T</kbd>/<kbd>G</kbd> lock theme/genre</p>
+    <p class="hint"><kbd>Space</kbd> randomize · <kbd>M</kbd> words/phrases · <kbd>F</kbd> fusion ·<kbd>T</kbd>/<kbd>G</kbd> lock theme/genre</p>
 
     <section class="history" hidden id="historySection">
       <h2>Recent rolls</h2>

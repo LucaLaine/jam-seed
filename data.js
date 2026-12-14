@@ -3,7 +3,7 @@
  * - WORDS_RAW: whitespace-separated single words (lowercase; title-cased at runtime).
  * - PHRASES_RAW: one hand-picked phrase per line.
  * - PHRASE_PARTS: building blocks combined by templates in script.js for extra variety.
- * - GENRES: "Name|Short description", scoped to what a small team can build.
+ * - GENRES: "Name|Short description" grouped under "# Category" lines, scoped to ~3 months of work.
  * Duplicates and blank lines are removed automatically, so adding entries is safe.
  */
 
@@ -1456,86 +1456,313 @@ const PHRASE_PARTS = {
     Shrinks|Grows|Runs Out|Goes Dark|Starts Ticking|Moves|Leaves|Arrives|Stays|Cries|Laughs|Lies|Floats|Sinks|Hungers`,
 };
 
+// Genres scoped so a small team can finish one in about 3 months.
+// "# Category" lines group the genres below them; fusion mode pairs genres from different categories.
+// Each genre line is "Name|Short description".
 const GENRES = `
+# Platforming
 Platformer|Run, jump and land your way to the end.
 Precision Platformer|Tight controls, brutal jumps, instant respawns.
 Puzzle Platformer|Platforming where every room is a riddle.
 3D Platformer|Jump around a compact 3D playground.
-Roguelike|Permadeath runs through procedurally generated rooms.
-Roguelite|Die, keep a little progress, and try again stronger.
-Deckbuilder|Grow and refine a deck of cards over a run.
-Card Battler|Duel opponents with a hand of cards.
-Solitaire-like|A single-player card game with a twist.
-Dice Builder|Roll, upgrade and combo a pool of dice.
+Auto-Scrolling Platformer|The screen moves on; keep up or get squished.
+Momentum Platformer|Build speed on slopes and keep the flow going.
+Grappling Platformer|Swing, hook and zip from point to point.
+Wall-Jump Climber|Scale a tall shaft one wall jump at a time.
+Vertical Climber|Keep going up; don't fall.
+Punishing Climber|One long climb where a single slip can cost everything.
+Single-Screen Platformer|Every level fits on one screen.
+Cinematic Platformer|Deliberate movement, deadly traps, atmosphere first.
+Gravity-Flip Platformer|Flip which way is down.
+Co-op Platformer|Two players must help each other reach the exit.
+Physics Platformer|Your character is wobbly, bouncy or round.
+World-Swap Platformer|Switch between two versions of each level to get through.
+
+# Action
+Beat 'em Up|Brawl through waves of enemies.
+Hack and Slash|Fast melee combat against crowds.
+Boss Rush|Nothing but boss fights, back to back.
+Arena Brawler|Survive escalating waves inside a single arena.
+Top-Down Brawler|Melee scraps seen from above.
+Room-Clearing Action|Clear one room of enemies, then the next.
+Dodge 'em Up|You can't attack. Just survive.
+Parry Game|Every fight hinges on perfectly timed parries.
+Minimalist Duel|One-hit duels where timing is everything.
+Stealth|Stay unseen and avoid a fight.
+Stealth Action|Sneak, strike, vanish.
+Heist Game|Plan the job, then watch the plan fall apart.
+Chase Game|You're being hunted; keep moving.
+Vehicle Combat|Arm a car and smash rivals in an arena.
+Tank Battle|Aim, ricochet shots and outmaneuver other tanks.
+Dogfight|Arcade plane battles in open skies.
+Naval Battle|Ship-to-ship fights with cannons and wind.
+Monster Rampage|You're the giant monster; flatten the town.
+
+# Shooter
 Bullet Heaven|You are the bullet storm; mow down endless hordes.
 Bullet Hell|Weave through screens full of projectiles.
 Shoot 'em Up|Scrolling shooter with waves of enemies.
 Twin-Stick Shooter|Move with one stick, aim with the other.
 Top-Down Shooter|Run and gun from a bird's-eye view.
+Run and Gun|Side-scrolling shooting on the move.
 Rail Shooter|The path is fixed; your aim is not.
 Retro FPS|Fast, sprite-based first-person shooting.
 Arena Shooter|Survive and score in a single enclosed arena.
-Beat 'em Up|Brawl through waves of enemies.
-Hack and Slash|Fast melee combat against crowds.
-Boss Rush|Nothing but boss fights, back to back.
-Dungeon Crawler|Grid-based exploration of dark corridors.
-Turn-Based Tactics|Position units on a grid and outthink the enemy.
+Gallery Shooter|Targets pop up; hit them fast.
+Fixed Shooter|Hold the bottom of the screen against what descends.
+Inertia Shooter|Drift with momentum while blasting debris.
+Artillery Game|Set angle and power, then lob shells across the terrain.
+Sniper Game|One shot, careful observation.
+Bullet-Time Shooter|Slow time to line up impossible shots.
+Solo Extraction|Grab what you can and get out before it's too late.
+
+# Strategy
 Tower Defense|Place defenses to stop waves along a path.
-Survival Horror|Scarce resources, scary things and nowhere safe.
-Psychological Horror|Dread that comes from the mind, not just monsters.
-Stealth|Stay unseen and avoid a fight.
-Walking Simulator|Atmosphere and story discovered by exploring.
-Narrative Adventure|A story-first game with light interaction.
-Point-and-Click Adventure|Click on things, collect items and solve odd puzzles.
-Visual Novel|Read, choose and follow branching routes.
-Interactive Fiction|A story told in text and shaped by choices.
-Choice-Driven Narrative|Quick decisions with consequences that pile up.
-Dating Sim|Build relationships through conversation and choices.
-Detective / Deduction|Gather clues and name the culprit.
-Escape Room|Get out of a locked space using what you find.
-Hidden Object|Search detailed scenes for hidden items.
+Reverse Tower Defense|You're the attacker, sending units through the defenses.
+Lane Defense|Hold several lanes against advancing enemies.
+Turn-Based Tactics|Position units on a grid and outthink the enemy.
+Tactics Puzzle|Fixed tactical scenarios with one best solution.
+Hex Skirmish|Short turn-based battles on a hex grid.
+Wargame Lite|Small armies, simple rules, big decisions.
+Base Defense|Fortify by day, defend by night.
+Siege Game|Break into a fortress, or hold one.
+Territory Control|Spread across a small map and hold ground.
+Commander Game|You give orders; your units act on their own.
+Chess Variant|Familiar pieces, new rules.
+Abstract Strategy|Simple pieces, deep decisions, no luck.
+
+# Cards & Dice
+Deckbuilder|Grow and refine a deck of cards as you play.
+Card Battler|Duel opponents with a hand of cards.
+Solitaire-like|A single-player card game with a twist.
+Dice Builder|Roll, upgrade and combo a pool of dice.
+Dice Battler|Roll dice and assign them to actions.
+Poker-like|Build scoring hands, then bend the rules.
+Trick-Taking Card Game|Win tricks, follow suit, break expectations.
+Card Crawler|Explore a dungeon made of cards.
+Drafting Game|Pick one, pass the rest.
+Push-Your-Luck|Keep going for more, or stop before you bust.
+Bag Builder|Draw tokens from a bag you slowly improve.
+Slot Machine Builder|Upgrade the reels until the machine breaks.
+Tile-Laying|Place tiles to build a map and score points.
+Worker Placement|Send a few workers to claim limited actions.
+Card Puzzle|Solve fixed puzzles with the hand you're given.
+Digital Board Game|A tabletop-style game played on screen.
+
+# Roguelike
+Roguelike|Permadeath runs through procedurally generated rooms.
+Roguelite|Die, keep a little progress, and try again stronger.
+Traditional Roguelike|Turn-based and grid-based, one careful step at a time.
+Action Roguelite|Fast real-time combat in short procedural runs.
+Puzzle Roguelike|Turn-based, puzzle-like fights in short runs.
+Roguelike Deckbuilder|Build a deck over a single run, then start fresh.
+Backpack Battler|Arrange items in a grid inventory for synergies.
+Descent Game|Go down floor by floor. How deep can you get?
+Daily Challenge Game|One seeded run per day, the same for everyone.
+Dungeon Crawler|Grid-based exploration of dark corridors.
+
+# Puzzle
 Puzzle|Pure brain teasers, one level at a time.
 Physics Puzzle|Solve problems with gravity, momentum and things that tip over.
 Block-Pushing Puzzle|Push boxes onto goals without getting stuck.
-Logic Grid Puzzle|Deduce the solution from a set of clues on a grid.
+Logic Grid Puzzle|Deduce the solution from clues on a grid.
 Falling Block Puzzle|Arrange falling pieces before they stack up.
 Match-3|Swap tiles to make matches and chain combos.
+Pair-Matching|Find and clear matching pairs.
 Programming Puzzle|Solve problems by writing simple instructions.
-Idle / Incremental|Numbers go up; unlock systems over time.
-Clicker|Click to earn, spend to click better.
-Cooking Game|Prepare dishes fast and get the orders right.
+Escape Room|Get out of a locked space using what you find.
+Hidden Object|Search detailed scenes for hidden items.
+Sliding Puzzle|Slide pieces into the right arrangement.
+Laser Puzzle|Redirect beams with mirrors and prisms.
+Pipe Puzzle|Connect the flow from source to goal.
+Circuit Puzzle|Wire up logic to make the lights turn on.
+Rotation Puzzle|Rotate pieces, or the whole world, to line things up.
+Perspective Puzzle|Change the view to change what's possible.
+Time-Loop Puzzle|Replay the same moments with more knowledge each time.
+Rewind Puzzle|Undoing time is the core mechanic.
+Recursion Puzzle|Levels inside levels inside levels.
+Line-Drawing Puzzle|Draw one path that satisfies every rule.
+Color-Mixing Puzzle|Blend colors to match the target.
+Packing Puzzle|Fit every shape into the space.
+Ice-Sliding Puzzle|You slide until you hit something.
+Clone Puzzle|Record yourself, then cooperate with past copies.
+Gravity Puzzle|Change gravity to move everything around.
+Bridge-Building Puzzle|Build structures that hold under load.
+Chain-Reaction Puzzle|Set off one thing and let the cascade do the rest.
+Contraption Builder|Assemble a silly machine to complete a simple task.
+Rule-Discovery Puzzle|Work out the unspoken rules from examples.
+Minesweeper-like|Read number clues to avoid hidden danger.
+Mechanism Puzzle|Fiddle with intricate boxes, locks and devices.
+Crowd-Guiding Puzzle|Lead a group of wanderers to safety with indirect tools.
+
+# Narrative
+Walking Simulator|Atmosphere and story discovered by exploring.
+Narrative Adventure|A story-first game with light interaction.
+Point-and-Click Adventure|Click on things, collect items and solve odd puzzles.
+Single-Room Adventure|A whole adventure inside one detailed room.
+Visual Novel|Read, choose and follow branching routes.
+Interactive Fiction|A story told in text and shaped by choices.
+Text Parser Adventure|Type commands, read what happens.
+Choice-Driven Narrative|Quick decisions with consequences that pile up.
+Branching Short Story|One sitting, many endings.
+Dating Sim|Build relationships through conversation and choices.
+Conversation Game|Dialogue is the only verb.
+Epistolary Game|Tell the story through letters, emails or documents.
+Desktop Simulator|Investigate through a fake computer desktop.
+Detective / Deduction|Gather clues and name the culprit.
+Investigation Game|Examine scenes and piece together what happened.
+Courtroom Drama|Present evidence and catch lies in testimony.
+Interrogation Game|Question suspects and spot contradictions.
+Document Inspector|Check paperwork against the rules and decide who passes.
+Memory Exploration|Walk through someone's memories to understand them.
+Vignette Collection|A handful of short scenes tied together by a theme.
+Journaling Game|Reflect, write and react to prompts.
+Slice of Life|Small everyday moments that matter.
+
+# Horror
+Survival Horror|Scarce resources, scary things and nowhere safe.
+Psychological Horror|Dread that comes from the mind, not just monsters.
+Found-Footage Horror|Explore through a camera lens.
+Analog Horror|Unsettling tapes, broadcasts and static.
+Lo-Fi Horror|Low-poly, short and deeply uneasy.
+Spot-the-Anomaly|Notice what changed before it's too late.
+Hide-and-Seek Horror|Something hunts you. Hide well.
+Night Shift Horror|Survive a shift by watching cameras and doors.
+Cosmic Horror|Small humans, huge unknowable things.
+Horror Comedy|Scary situations played for laughs.
+Liminal Spaces|Explore empty, familiar places that feel wrong.
+
+# Sim & Cozy
 Cozy Game|Low stakes and gentle goals in a warm atmosphere.
+Cooking Game|Prepare dishes fast and get the orders right.
 Virtual Pet|Care for a creature that depends on you.
 Fishing Game|Cast, wait, reel and discover what's down there.
 Job Simulator|Do a specific job, absurdly or faithfully.
 Delivery Game|Get the package from A to B, whatever it takes.
-Arcade Racer|Fast, forgiving racing with drifts and boosts.
+Small Survival|Get through a few nights with what you can scavenge.
+Idle / Incremental|Numbers go up; unlock systems over time.
+Clicker|Click to earn, spend to click better.
+Cleaning Game|Make a filthy place spotless.
+Restoration Game|Repair and restore old objects.
+Organizing Game|Find a place for everything.
+Decorating Game|Arrange a space until it feels right.
+Gardening Game|Grow one small garden your own way.
+Photography Game|Explore and capture the perfect shot.
+Caretaking Game|Look after someone or something for a short while.
+Bartending Game|Mix drinks and listen to customers.
+Tinkering Game|Take apart and fix gadgets on your workbench.
+Traffic Controller|Route trains, planes or cars without collisions.
+Chill Driving|A calm drive with nowhere to be.
+
+# Arcade
+Score Attack Arcade|One screen, one mechanic, chase the high score.
 Endless Runner|Keep running and dodging as long as you can.
-Vertical Climber|Keep going up; don't fall.
+Snake-like|Grow longer, steer carefully, don't bite yourself.
+Maze Chase|Collect everything in the maze while pursuers close in.
+Crossing Game|Get across busy lanes in one piece.
+Brick Breaker|Bounce a ball to smash every block.
+Pinball|Flippers, bumpers and multiball.
+One-Button Game|Everything is controlled with a single input.
+Stacking Game|Pile things up without toppling them.
+Balance Game|Keep something from tipping over.
+Catch Game|Catch the good stuff, avoid the bad.
+Whack-a-Mole|React fast to things popping up.
+Timing Game|Everything comes down to pressing at the right moment.
+Reaction Game|Pure reflexes, measured in milliseconds.
+Hyper-Casual|One tap, instant fun, infinite retries.
+Claw Machine|Grab prizes with a frustratingly weak claw.
+
+# Racing & Movement
+Arcade Racer|Fast, forgiving racing with drifts and boosts.
+Top-Down Racer|Race from above on tight tracks.
+Time Trial|You versus the clock.
+Combat Racer|Race and attack your rivals.
+Drift Game|Score points by sliding sideways.
+Physics Driving|Wobbly vehicles over rough terrain.
+Boat Racing|Race on choppy water.
+Downhill|Ride, ski or roll down a mountain.
+Skateboarding|Chain tricks and find grind lines.
+Parkour|Flow across rooftops and walls.
+Flight / Gliding|The joy of moving through the air.
+Sailing|Read the wind and navigate.
+Diving Game|Explore underwater with limited air.
+
+# Sports
+Arcade Sports|Simplified, exaggerated sports action.
+Physics Golf|Get the ball in the hole any way physics allows.
+Minigolf|Short holes with silly obstacles.
+Bowling|Roll the ball, knock down the pins.
+Billiards-like|Angles, spin and pockets.
+Curling-like|Slide, sweep and knock rivals out of the house.
+Dodgeball|Throw, catch, dodge.
+Tennis-like|Rally back and forth until someone misses.
+Archery|Account for wind and gravity.
+Sumo / Push-Out|Shove opponents out of the ring.
+
+# Music & Rhythm
 Rhythm Game|Act on the beat.
+Rhythm Action|Fight, move or dodge in time with the music.
 Music Toy|Playful, open-ended sound making.
-Typing Game|Your keyboard is your weapon.
-Word Game|Make, guess or unscramble words.
+Music Sequencer|Compose loops to solve challenges.
+Musical Puzzle|Solve puzzles with melodies and notes.
+Audio-Only Game|Play by sound alone.
+Interactive Music Video|Play through a single song.
+
+# Party & Multiplayer
 Party Game|Chaotic short rounds for a group on one screen.
 Microgame Collection|A rapid-fire string of five-second games.
 Local Co-op|Work together on the same couch.
 Couch Versus|Friends compete on one screen.
-Arcade Sports|Simplified, exaggerated sports action.
-Physics Golf|Get the ball in the hole any way physics allows.
-Pinball|Flippers, bumpers and multiball.
-Brick Breaker|Bounce a ball to smash every block.
-One-Button Game|Everything is controlled with a single input.
+Cooperative Chaos|A shared task that falls apart without teamwork.
+Asymmetric Local Co-op|Two players with very different roles and views.
+One-Controller Co-op|Two people share one controller.
+Hot-Seat Game|Pass the controller between turns.
+Last One Standing|Knock your friends off the stage.
+Drawing Party Game|Draw it, then guess it.
+Bluffing Game|Lie convincingly and catch the liars.
+
+# Sandbox & Toys
 Physics Sandbox|A playground of systems to poke at.
 Destruction Sandbox|Break things in satisfying ways.
-Flight / Gliding|The joy of moving through the air.
+Digital Toy|No goals, just something satisfying to play with.
+Falling-Sand Sandbox|Pour, burn and mix particles.
+Level-Editor Game|Building levels is the game.
+Creature Builder|Assemble a creature and see how it moves.
+Vehicle Builder|Bolt parts together and test what you made.
+Ecosystem Sim|Set up a tiny world and watch it balance itself.
+Cellular Automaton|Simple rules, emergent patterns.
+Generative Art Toy|Make pretty things from simple inputs.
+
+# Exploration
 Exploration|Find what's out there; the map is the reward.
-Stacking Game|Pile things up without toppling them.
-Digital Board Game|A tabletop-style game played on screen.
+Tiny Open World|A small world packed with secrets.
+Cartography Game|Map the world as you explore it.
+Excavation|Dig carefully and uncover what's buried.
+Planet Hopping|Visit a handful of strange little planets.
+Spelunking|Descend into caves with limited light and rope.
+Hiking Game|A peaceful trek up a mountain.
+Treasure Hunt|Follow clues to buried loot.
+
+# Words & Knowledge
+Typing Game|Your keyboard is your weapon.
+Word Game|Make, guess or unscramble words.
+Word Guessing|Guess the hidden word with limited tries.
+Crossword-like|Fill a grid from clues.
+Word Search|Hunt for words hidden in a grid.
+Spelling Battle|Spell words to attack.
+Language Puzzle|Decipher an unknown language from context.
+Cipher Game|Crack codes and secret messages.
+Poetry Game|Assemble verses from fragments.
+Trivia Game|Know things, score points.
+Quiz Show|A game show with a host and rising stakes.
+
+# Experimental
 Art Game|Experience comes first and mechanics second.
+Experimental|Break a convention and see what happens.
+Anti-Game|Subvert what players expect from a game.
+Meta Game|The game knows it's a game.
+Empathy Game|Put the player in someone else's situation.
+Serious Game|Tackle a real issue through play.
 Educational|Learn something real by playing.
-Score Attack Arcade|One screen, one mechanic, chase the high score.
-Puzzle Roguelike|Turn-based, puzzle-like fights in short runs.
-Small Survival|Get through a few nights with what you can scavenge.
-Single-Room Adventure|A whole adventure inside one detailed room.
-Snake-like|Grow longer, steer carefully, don't bite yourself.
+Ambient Game|Calm, atmospheric and barely interactive.
 `;

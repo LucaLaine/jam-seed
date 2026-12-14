@@ -58,13 +58,19 @@ h1 {
 
 .tagline { color: var(--muted); margin: 10px 0 0; }
 
-/* Mode switch */
+/* Mode switches */
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px 48px;
+  margin-bottom: 24px;
+}
+
 .mode {
   display: flex;
   align-items: center;
-  justify-content: center;
   gap: 12px;
-  margin-bottom: 24px;
   font-weight: 600;
 }
 
@@ -134,9 +140,21 @@ h1 {
   overflow-wrap: anywhere;
 }
 .value.rolling { color: var(--muted); }
-#genreValue { font-size: clamp(1.5rem, 3.6vw, 2.2rem); }
+.genre-body { margin-top: auto; padding-top: 24px; }
+.genre-body .value { margin: 0; padding-top: 0; font-size: clamp(1.5rem, 3.6vw, 2.2rem); }
+.card.fused .genre-body .value { font-size: clamp(1.3rem, 3vw, 1.75rem); }
 
 .blurb { color: var(--muted); margin: 8px 0 0; min-height: 1.5em; }
+
+.fuse-x {
+  margin: 14px 0 6px;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.fuse-x span { font-size: 1.1rem; margin-right: 4px; }
 
 .plus {
   align-self: center;
