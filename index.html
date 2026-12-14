@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jam Seed — Game Jam Prompt Generator</title>
+  <meta name="description" content="Roll a random theme and an indie-friendly game genre for your next game jam.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%B2%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <h1>Jam Seed</h1>
+      <p class="tagline">A random theme and an indie-sized genre for your next game jam.</p>
+    </header>
+
+    <div class="mode">
+      <span class="mode-label" id="wordsLabel">Words</span>
+      <label class="switch" title="Toggle between single words and short phrases (M)">
+        <input type="checkbox" id="phraseToggle" role="switch" aria-labelledby="wordsLabel phrasesLabel">
+        <span class="track"><span class="thumb"></span></span>
+      </label>
+      <span class="mode-label" id="phrasesLabel">Phrases</span>
+    </div>
+
+    <section class="cards" aria-live="polite">
+      <article class="card" id="themeCard">
+        <div class="card-head">
+          <span class="label">Theme</span>
+          <button class="lock" data-slot="theme" aria-pressed="false" title="Lock theme (T)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path class="shackle-open" d="M8 11V7a4 4 0 0 1 7.5-2"/><path class="shackle-closed" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <span class="lock-text">Lock</span>
+          </button>
+        </div>
+        <p class="value" id="themeValue">&nbsp;</p>
+      </article>
+
+      <div class="plus" aria-hidden="true">+</div>
+
+      <article class="card" id="genreCard">
+        <div class="card-head">
+          <span class="label">Genre</span>
+          <button class="lock" data-slot="genre" aria-pressed="false" title="Lock genre (G)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path class="shackle-open" d="M8 11V7a4 4 0 0 1 7.5-2"/><path class="shackle-closed" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <span class="lock-text">Lock</span>
+          </button>
+        </div>
+        <p class="value" id="genreValue">&nbsp;</p>
+        <p class="blurb" id="genreBlurb">&nbsp;</p>
+      </article>
+    </section>
+
+    <div class="actions">
+      <button id="rollBtn" class="primary">Randomize</button>
+      <button id="copyBtn" class="ghost">Copy</button>
+      <button id="shareBtn" class="ghost">Share link</button>
+    </div>
+    <p class="hint"><kbd>Space</kbd> randomize · <kbd>M</kbd> words/phrases · <kbd>T</kbd>/<kbd>G</kbd> lock theme/genre</p>
+
+    <section class="history" hidden id="historySection">
+      <h2>Recent rolls</h2>
+      <ol id="historyList"></ol>
+    </section>
+
+    <footer class="foot">
+      <p id="stats"></p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
